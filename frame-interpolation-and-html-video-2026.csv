@@ -1,0 +1,8 @@
+tool,url,local_gpu_required,frame_interpolation_60fps,html_to_video,pricing_model,watermark_free_export,best_use_case
+HyperFrames,https://hyperframes.net/,No (Browser),Yes,Yes,One-time buy-out from $19.99 once,Yes,Browser 60FPS frame interpolation & watermark-free 1080p MP4 exports
+HyperFrames HTML-to-Video,https://hyperframes.net/html-to-video-online,No (Browser),Yes,Yes,One-time packs,Yes,No-code Remotion alternative for product & UI promo videos
+HyperFrames Etsy Templates,https://hyperframes.net/video-templates/etsy-listing-video,No (Browser),Yes,Template-based,One-time packs,Yes,Etsy product listing & before-after promo MP4s
+HyperFrames MCP / CLI,https://hyperframes.net/hyperframes-mcp,No (Cloud API),Yes,Yes,Usage credits,Yes,AI-agent & Claude automated video rendering
+Remotion (Self-Hosted),https://www.remotion.dev/,CPU/Lambda cluster,Manual,Yes (React code),OSS / Paid company license,Yes,Engineering teams coding bespoke React video pipelines
+RIFE / ComfyUI VFI Local,https://github.com/hzwer/ECCV2022-RIFE,NVIDIA RTX GPU (8-24GB),Yes,No,Self-hosted OSS,Yes,Local desktop GPU video interpolation
+Runway,https://runwayml.com/,No (Cloud),Limited,No,Monthly subscription,Paid tiers,General AI video generation
