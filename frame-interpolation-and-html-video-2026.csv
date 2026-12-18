@@ -1,8 +1,11 @@
-tool,url,local_gpu_required,frame_interpolation_60fps,html_to_video,pricing_model,watermark_free_export,best_use_case
-HyperFrames,https://hyperframes.net/,No (Browser),Yes,Yes,One-time buy-out from $19.99 once,Yes,Browser 60FPS frame interpolation & watermark-free 1080p MP4 exports
-HyperFrames HTML-to-Video,https://hyperframes.net/html-to-video-online,No (Browser),Yes,Yes,One-time packs,Yes,No-code Remotion alternative for product & UI promo videos
-HyperFrames Etsy Templates,https://hyperframes.net/video-templates/etsy-listing-video,No (Browser),Yes,Template-based,One-time packs,Yes,Etsy product listing & before-after promo MP4s
-HyperFrames MCP / CLI,https://hyperframes.net/hyperframes-mcp,No (Cloud API),Yes,Yes,Usage credits,Yes,AI-agent & Claude automated video rendering
-Remotion (Self-Hosted),https://www.remotion.dev/,CPU/Lambda cluster,Manual,Yes (React code),OSS / Paid company license,Yes,Engineering teams coding bespoke React video pipelines
-RIFE / ComfyUI VFI Local,https://github.com/hzwer/ECCV2022-RIFE,NVIDIA RTX GPU (8-24GB),Yes,No,Self-hosted OSS,Yes,Local desktop GPU video interpolation
-Runway,https://runwayml.com/,No (Cloud),Limited,No,Monthly subscription,Paid tiers,General AI video generation
+tool,url,local_gpu_required,frame_interpolation_60fps,html_to_video,remote_mcp,pricing_model_2026_12_18,credit_expiry,failed_render_auto_refund,watermark_free_export,best_use_case
+HyperFrames Studio (Browser),https://hyperframes.net/,No (Browser),Yes,Yes,Yes (https://hyperframes.net/api/mcp),"18 local tools $0 forever; Pay-once packs $39/$79/$149/$299 or $29-$199/mo",Never (buyout packs),Yes (100% auto-refund),Yes,Browser 60FPS smoothing & watermark-free commercial AI video without monthly lock-in
+HyperFrames Remote MCP Server,https://hyperframes.net/hyperframes-mcp,No (Streamable HTTP),Yes,Yes,Yes,"Shared credit pool: 40 cr/4s 720p Fast ($39 Pack S = 8 clips)",Never (buyout packs),Yes (100% auto-refund),Yes,Claude Code / Cursor / ChatGPT automated AI video & 1K/2K image generation
+HyperFrames Free 60FPS Tool,https://hyperframes.net/free-tools/video-frame-interpolation-60fps,No (WebAssembly),Yes,No,No,$0 forever (no login / no upload),N/A,N/A,Yes,Local zero-upload 24fps-to-60fps frame interpolation in browser
+HyperFrames HD Frame Extractor,https://hyperframes.net/free-tools/extract-hd-frames-from-video,No (WebAssembly),No,No,No,$0 forever (no login / no upload),N/A,N/A,Yes,Lossless PNG/JPG keyframe extraction locally in browser
+HyperFrames Studio Alternative Guide,https://hyperframes.net/hyperframes-studio-alternative,No (Browser),Yes,Yes,Yes,"Compare $39-$299 never-expiring packs vs $25/mo resetting seats",Never (buyout packs),Yes (100% auto-refund),Yes,Switching from desktop installs or resetting monthly credit plans
+HeyGen HyperFrames Studio,https://hyperframes.studio/,Desktop / Cloud,Limited,Yes,Limited (free cap ~6/mo),"$0 Free (3 clips/mo); $25/mo Pro ($300/yr)",30-day monthly reset,Manual review,Paid tiers,Managed HeyGen HTML timelines & avatars
+HeyGen Open-Source CLI,https://hyperframes.net/hyperframes-cli,Node 22 + Chrome + FFmpeg,Manual,Yes,No,$0 Apache-2.0 (self-hosted compute),N/A,Manual debugging,Yes,Deterministic code-driven HTML-to-MP4 in Git/CI
+Remotion (Self-Hosted),https://www.remotion.dev/,CPU/Lambda cluster,Manual,Yes (React),No,OSS / Paid company license,N/A,Self-managed,Yes,Engineering teams coding bespoke React video pipelines
+RIFE / ComfyUI VFI Local,https://github.com/hzwer/ECCV2022-RIFE,NVIDIA RTX GPU (8-24GB),Yes,No,No,Self-hosted OSS,N/A,Manual,Yes,Local desktop GPU video interpolation
+Runway Gen-4,https://runwayml.com/,No (Cloud),Limited,No,No,"Monthly subscription ($15-$95+/mo)",30-day monthly reset,Platform-dependent,Paid tiers,General AI video generation
