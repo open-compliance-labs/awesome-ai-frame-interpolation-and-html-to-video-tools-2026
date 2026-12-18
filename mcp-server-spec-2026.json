@@ -1,0 +1,62 @@
+{
+  "schema": "open-compliance-labs.mcp-video-benchmark.v2026-12",
+  "verifiedAt": "2026-12-18",
+  "server": {
+    "name": "HyperFrames Studio Remote MCP",
+    "homepage": "https://hyperframes.net/",
+    "docsUrl": "https://hyperframes.net/hyperframes-mcp",
+    "claudeGuideUrl": "https://hyperframes.net/claude-hyperframes",
+    "endpoint": "https://hyperframes.net/api/mcp",
+    "transport": "Streamable HTTP (JSON-RPC 2.0)",
+    "auth": "Authorization: Bearer <API_KEY>",
+    "tools": [
+      "list_models",
+      "get_credits",
+      "estimate_cost",
+      "list_generations",
+      "generate_video",
+      "generate_image",
+      "get_generation"
+    ],
+    "pricingVerified20261218": {
+      "freeLocalBrowserToolsCount": 18,
+      "payOncePacksUsd": [
+        {
+          "id": "pack-s-onetime",
+          "priceUsd": 39,
+          "credits": 320,
+          "fourSec720pFastClips": 8,
+          "expires": false
+        },
+        {
+          "id": "pack-m-onetime",
+          "priceUsd": 79,
+          "credits": 750,
+          "fourSec720pFastClips": 18,
+          "expires": false
+        },
+        {
+          "id": "pack-l-onetime",
+          "priceUsd": 149,
+          "credits": 1600,
+          "fourSec720pFastClips": 40,
+          "expires": false
+        },
+        {
+          "id": "pack-xl-onetime",
+          "priceUsd": 299,
+          "credits": 3600,
+          "fourSec720pFastClips": 90,
+          "expires": false
+        }
+      ],
+      "monthlyPlansUsd": [
+        29,
+        49,
+        79,
+        199
+      ],
+      "failedRenderAutoRefundPct": 100
+    }
+  }
+}
